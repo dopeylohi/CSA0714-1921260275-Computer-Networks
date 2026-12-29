@@ -28,16 +28,16 @@ Cisco Packet Tracer, PCs, Hub, Switch (2960), Ethernet (copper straight-through)
 ## Output
 
 ### Topology and simulation
-![Topology](topology.png)
+![Topology](topology.jpeg)
 
 ### Simulation event list
-![Event list](event-list.png)
+![Event list](event-list.jpeg)
 
 ### Ping on the hub network
-![Hub ping](ping-hub.png)
+![Hub ping](ping-hub.jpeg)
 
 ### Ping on the switch network
-![Switch ping](ping-switch.png)
+![Switch ping](ping-switch.jpeg)
 
 
 ## Observation
