@@ -39,8 +39,6 @@ Cisco Packet Tracer, PCs, Hub, Switch (2960), Ethernet (copper straight-through)
 ### Ping on the switch network
 ![Switch ping](ping-switch.png)
 
-### Broadcast ping
-![Broadcast ping](ping-broadcast.png)
 
 ## Observation
 - A hub forwards incoming signals to all its other ports.
